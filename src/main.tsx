@@ -2,13 +2,13 @@ import {StrictMode} from 'react';
 import {createRoot} from 'react-dom/client';
 import App from './App.tsx';
 import './index.css';
-import MobileOnly from './components/MobileOnly.tsx';
+import TimeLock from './components/TimeLock.tsx';
 
 createRoot(document.getElementById('root')!).render(
   <StrictMode>
    
-     {/* <MobileOnly> */}
+     <TimeLock>
      <App />
-      {/* </MobileOnly> */}
+      </TimeLock>
   </StrictMode>,
 );
