@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState, type ReactNode } from 'react';
 
-const DURATION_MS = 2 * 60 * 1000; // 5 minutes
+const DURATION_MS = 1 * 60 * 1000; // 1 minute
 const STORAGE_KEY = 'site_first_visit';
 
 function getStartTime(): number {
