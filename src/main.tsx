@@ -7,8 +7,8 @@ import TimeLock from './components/TimeLock.tsx';
 createRoot(document.getElementById('root')!).render(
   <StrictMode>
    
-     <TimeLock>
+     {/* <TimeLock> */}
      <App />
-      </TimeLock>
+      {/* </TimeLock> */}
   </StrictMode>,
 );
