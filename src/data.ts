@@ -72,7 +72,7 @@ export const SIGNATURE_FOODS: SignatureFood[] = [
     image: '/assets/burger.jpg',
     price: 6000,
     unit: '10 pièces',
-    description: 'Brioche dorée maison au sésame, bœuf Black Angus, cheddar affiné, compotée d\'oignons caramélisés et notre sauce secrète à la truffe noire.',
+    description: 'Brioche dorée maison au sésame, bœuf Black Angus, cheddar affiné, compotée d\'oignons caramélisés et notre sauce blanche.',
     highlight: 'L\'incontournable street food réinventé sous un angle d\'une rare élégance culinaire.'
   },
   {

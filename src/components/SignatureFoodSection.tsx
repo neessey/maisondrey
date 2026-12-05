@@ -113,9 +113,12 @@ export default function SignatureFoodSection({ selectedItems, onToggleItem }: Si
 
                   {/* Content details shown on hover or tap */}
                   <div className="relative z-10 flex flex-col space-y-2 text-[#FFFDF9]" onClick={() => setFocusedFood(food)}>
-                    <span className="font-serif italic text-xs text-[#E8C89A] tracking-wider leading-none">
-                      {food.frenchTitle}
-                    </span>
+                    <span className="font-serif text-lg text-[#E8C89A]">
+    {food.price.toLocaleString()} FCFA
+  </span>
+  <span className="font-serif italic text-xs text-[#E8C89A] tracking-wider leading-none">
+    {food.frenchTitle}
+  </span>
                     <h3 className="font-serif text-2xl tracking-wide uppercase font-medium leading-none">
                       {food.title}
                     </h3>
